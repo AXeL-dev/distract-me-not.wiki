@@ -15,7 +15,7 @@ Welcome to Distract Me Not FAQ! you'll find below a list of the most frequently 
 
 <br>
 
-:pushpin:. How to allow iframes and embeds loading like youtube embedded videos :question:
+:pushpin:. How to allow iframes/embeds loading like youtube embedded videos :question:
 ---
 
 :point_right:. Go to the `blocking` settings & change the `Frames type` value from `All frames` to `Main frames`, otherwise you can refer to the solution proposed [here](https://github.com/AXeL-dev/distract-me-not/issues/32#issuecomment-878222937).
