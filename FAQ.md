@@ -5,7 +5,7 @@ Welcome to Distract Me Not FAQ! you'll find below a list of the most frequently 
 :pushpin:. What's the purpose of the combined mode :question:
 ---
 
-:point_right:. The combined mode saw the light as a fix to the issue [#25](https://github.com/AXeL-dev/distract-me-not/issues/25), so as a short answer, the combined mode works as an exclusion list for the blacklist, but to make it more clear, let's take the following example:
+:point_right:. The combined mode saw the light as a fix to the issue [#25](https://github.com/AXeL-dev/distract-me-not/issues/25), so as a short answer, when the combined mode is enabled the whitelist works as an exclusion list for the blacklist, but to make it more clear, let's take the following example:
 - You have a blacklist with the following domain name pattern: `*.youtube.com`.
 - But still you want to allow to the `accounts.youtube.com` domain name.
 
