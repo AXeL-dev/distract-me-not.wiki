@@ -1,5 +1,3 @@
-# FAQ
-
 Welcome to Distract Me Not FAQ! you'll find below a list of the most frequently asked questions with the appropriate answers/solutions.
 
 :pray: Please help on improving this FAQ by sending your questions/suggestions to [contact.axel.dev@gmail.com](mailto:contact.axel.dev@gmail.com).
