@@ -6,7 +6,7 @@ Welcome to Distract Me Not FAQ! you'll find below a list of the most frequently 
 
 - [What's the purpose of the combined mode?](#pushpin-whats-the-purpose-of-the-combined-mode)
 - [How to allow iframes/embeds like youtube embedded videos?](#pushpin-how-to-allow-iframesembeds-like-youtube-embedded-videos)
-- [How to disallow the extension from being disabled?](#pushpin-how-to-disallow-the-extension-from-being-disabled)
+- [How to prevent users from disabling the extension?](#pushpin-how-to-prevent-users-from-disabling-the-extension)
 
 ## :pushpin:. What's the purpose of the combined mode?
 
@@ -22,7 +22,10 @@ The combined mode saw the light as a fix to the issue [#25](https://github.com/A
 
 Go to the `blocking` settings & change the `Frames type` value from `All frames` to `Main frames`, otherwise you can refer to the solution proposed [here](https://github.com/AXeL-dev/distract-me-not/issues/32#issuecomment-878222937).
 
-## :pushpin:. How to disallow the extension from being disabled?
+
+![Capture d'écran Deepin_zone de sélection _20220619134630](https://user-images.githubusercontent.com/30635693/174481560-077e3d64-ab59-4217-908c-1e76579b32c4.png)
+
+## :pushpin:. How to prevent users from disabling the extension?
 
 Go to the `password` settings, enable password protection & set a password, then check the `Block access to extensions page` option & hit `Save`.
 
