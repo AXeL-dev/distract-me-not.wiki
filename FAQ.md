@@ -16,7 +16,7 @@ The combined mode saw the light as a fix to the issue [#25](https://github.com/A
 
 **Possible solutions**:
 - One of the possible solution could be to replace the `*.youtube.com` pattern with `www.youtube.com` on your blacklist, but the pitfall of this solution is that domain names like `m.youtube.com` for example won't be blocked unless manually added to the blacklist.
-- Here comes the combined mode to the rescue, by using it, you're telling the blocking process to block all links that matches with the `*.youtube.com` pattern with a single or multiple exception(s) which are the links/patterns on the whitelist.
+- Here comes the combined mode to the rescue, by using it, you're telling the blocking process to block all links that matches with the `*.youtube.com` pattern in the blacklist, with a single or multiple exception(s) which are the links/patterns on the whitelist: `accounts.youtube.com/*`.
 
 ## :pushpin:. How to allow iframes/embeds like youtube embedded videos?
 
